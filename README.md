@@ -1,5 +1,7 @@
 # OMA-SiteTester v16 (0.17.0)
 
+![OMA-SiteTester screenshot](docs/screenshot.png)
+
 ## v16 (0.17.0) — common progress status (do not build v15 or older)
 
 - Common progress status: crawl, load test (including scheduled runs started elsewhere), schedule add/run-now, save site/subpages and result export now show a bottom-right status card (task, current URL, elapsed/target, bar; indeterminate because the backend reports no intermediate count) with completion and error notices. The top running/finished pill, tabs, DB and settings are unchanged.
